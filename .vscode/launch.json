@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python Debugger: Ingest Standards Folder",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/GenAI_Agent_code.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--ingest-folder",
+                "${workspaceFolder}/standards_artifacts"
+            ]
+        }
+    ]
+}

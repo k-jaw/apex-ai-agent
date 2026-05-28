@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.log
+*.pdf
+*.py[cod]
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.venv312/
+.standards-crawl-browser/
+standards_artifacts/
+apex_oee_crawl/
+.DS_Store
